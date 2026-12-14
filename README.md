@@ -1,150 +1,55 @@
-<div align="center">
-  <img src="gemini-svg.svg" alt="Savindu Geethma" width="100%" />
-  
-  <p align="center">
-    <code><b>FULL STACK ENGINEER</b></code> • <code><b>AI AUTOMATION ARCHITECT</b></code> • <code><b>FOUNDER & TECH ENTREPRENEUR</b></code>
-  </p>
-</div>
----
+# Savindu Geethma
 
-###  Executive Brief
+**Software Engineering Undergraduate (Final Year)** | Full-Stack Systems • Computer Vision & AI Engineering
 
-A high-caliber **17-year-old** Software Engineering undergraduate bridging advanced systems programming with luxury brand execution and autonomous digital infrastructure. **Initiated core technical engineering at age 14**, compounding three years of raw concept development into production-grade systems architecture, multi-agent AI pipeline orchestration, and distributed cloud deployments.
-
-* **Timeline & Engineering Evolution:** Active exploration and compounding from age 14 to the current age of 17.
-* **Academic Foundation:** BSc (Hons) Software Engineering (Level 2) — University of Birmingham City (UK)
-* **Venture Footprint:**
-  * Founder & Owner @ **Dropti** (AI-Driven Startup Ecosystem)
-  * Brand Orchestrator @ **Zeylona** (Premium AI-Driven Luxury Spices & Tea)
-  * Director @ **Dropti Ceylon Plantations** (Premium Agro-Export Infrastructure)
+I am an 18-year-old BSc (Hons) Software Engineering final-year student focused on building reliable backend architectures, real-time computer vision pipelines, and automated data workflows. Currently preparing for industry software engineering roles and long-term research in **Physical AI & Robotics**.
 
 ---
 
-###   Enterprise Milestones & Live Architectures
+### Featured Engineering Projects
 
-####  Production Projects & Proprietary Systems
+#### 1. Real-Time Spatial Landmark Tracking (`realtime-mediapipe-tracking`)
+* **What it does:** A real-time computer vision pipeline for detecting and tracking hand and facial spatial landmarks from live camera feeds.
+* **Tech Stack:** Python, OpenCV, MediaPipe
+* **Engineering Focus:** Optimized frame processing loops for low-latency coordinate extraction, establishing a foundation for gesture-based human-robot interaction and spatial perception.
 
-<br />
+#### 2. EV Charging & AI-Assisted Navigation System (EZGO)
+* **What it does:** A web-based geospatial mapping platform combining route navigation with real-time EV charging station status tracking in Sri Lanka.
+* **Tech Stack:** React, TypeScript, REST APIs, Geospatial Mapping
+* **Engineering Focus:** Designed efficient client-side map rendering and state management to handle concurrent station status updates without UI lag.
 
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/PROJECT-EZGO.SPACE-22c55e?style=for-the-badge&labelColor=1e293b" alt="EZGO" />
-      <img src="https://img.shields.io/badge/INFRA-SRI_LANKA_FIRST-10b981?style=flat-square" alt="First in SL" />
-      <br /><br />
-      <b>AI Navigation & EV Charging Network</b>
-      <ul>
-        <li>Engineered a custom <b>React-driven spatial mapping infrastructure</b>, recognized as Sri Lanka's first deployment merging AI-assisted route navigation with real-time EV charging station telemetry.</li>
-        <li>Optimized geospatial client-side data rendering algorithms to handle concurrent hardware status streaming boundaries efficiently.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### 3. Open-Source Contribution — `llm-wiki` (v1.2.0)
+* **What it does:** Local-first personal knowledge base maintained by an LLM agent, implementing Andrej Karpathy's LLM Wiki pattern.
+* **Tech Stack:** TypeScript, Ollama (Local LLMs)
+* **Engineering Focus:** Contributed device-native LLM routing via Ollama, refined dynamic model slot handling, and resolved 40+ strict TypeScript type checks across multi-round code reviews.
 
-<br />
+#### 4. Full-Stack E-Commerce & Backend Systems (Dropti / Zeylona)
+* **What it does:** Production web storefront, order routing, and inventory management system built for an agro-export brand.
+* **Tech Stack:** Next.js, Tailwind CSS, Node.js, PostgreSQL (Supabase), n8n
+* **Engineering Focus:** Built relational database schemas with row-level security, automated order-to-inventory workflows, and self-hosted Linux VPS services running local inference via Ollama.
 
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/CORE-DROPTI_BACKEND-0ea5e9?style=for-the-badge&labelColor=1e293b" alt="Dropti Core" />
-      <img src="https://img.shields.io/badge/ARCH-DISTRIBUTED-0284c7?style=flat-square" alt="Distributed" />
-      <br /><br />
-      <b>Distributed Backend & Ecosystem Architecture</b>
-      <ul>
-        <li>Designed and built the centralized backend backbone for the entire Dropti ecosystem, handling secure state isolation, enterprise resource data structures, and transactional integrity.</li>
-        <li>Formulated the <b>Dropti Partners System</b>, a business-to-business logic layer managing programmatic integration, dynamic validation, and asset delivery pipelines for verified external stakeholders.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/RETAIL-ZEYLONA.STORE-f59e0b?style=for-the-badge&labelColor=1e293b" alt="Zeylona" />
-      <img src="https://img.shields.io/badge/LOGIC-AUTONOMOUS-d97706?style=flat-square" alt="Autonomous" />
-      <br /><br />
-      <b>Digital Luxury Commerce Infrastructure</b>
-      <ul>
-        <li>Architected and deployed the official production front-end node and distribution layer for the luxury tea and agro-export operation.</li>
-        <li>Integrated an extensive automated bookkeeping, order routing, and inventory tracking framework that functions completely autonomously behind the digital retail layer.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-####  Open Source Engineering & Core Automation
-
-<br />
-
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/OPEN_SOURCE-LLM--WIKI-8b5cf6?style=for-the-badge&labelColor=1e293b" alt="llm-wiki" />
-      <img src="https://img.shields.io/badge/CREDIT-HEADLINE_CONTRIBUTOR-a855f7?style=flat-square" alt="Headline Contributor" />
-      <br /><br />
-      <b>v1.2.0 Production Release — First External PR Merged</b>
-      <ul>
-        <li>Selected as Headline Contributor for architecting first-class device-native LLM routing via <b>Ollama</b>.</li>
-        <li>Optimized core dynamic model slot logic and successfully navigated <b>40+ strict TypeScript type boundaries</b> across a rigorous 4-round engineering synthesis.</li>
-      </ul>
-      <hr />
-      <img src="https://img.shields.io/badge/INFRA-AUTONOMOUS_WORKFLOWS-6366f1?style=for-the-badge&labelColor=1e293b" alt="Automation" />
-      <br /><br />
-      <b>Multi-Agent Orchestration & VPS Infrastructure</b>
-      <ul>
-        <li>Engineered self-sustaining multi-agent boardroom frameworks utilizing <b>n8n pipeline orchestration</b> coupled with <b>Supabase relational engines</b> to eliminate active manual corporate management.</li>
-        <li>Provisioned and tuned secure Linux <b>Virtual Private Servers (VPS)</b> running device-native <b>Ollama environments</b> for autonomous asset generation, semantic metadata syncing via APIs, and dynamic business logic scalability.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### 5. Academic & Enterprise Systems (BooksHub / SkillHub / CampusHub)
+* **What it does:** Desktop and web management systems for libraries, training academies, and campus administration.
+* **Tech Stack:** Java (Swing, Servlets/JSP), PHP, MySQL, JasperReports
+* **Engineering Focus:** Implemented relational database normalization, MVC architecture, session-based authentication filters, and automated PDF reporting.
 
 ---
 
-###  Core Technology Matrix
-┌─────────────────────────────────────────────────────────────────────────┐
-│  LANGUAGES        ▸  TypeScript  •  JavaScript (ES6+)  •  Python  •  Java  •  PHP       │
-├─────────────────────────────────────────────────────────────────────────┤
-│  FRONTEND         ▸  Next.js (App Router)  •  React  •  Tailwind CSS  •  Bootstrap     │
-├─────────────────────────────────────────────────────────────────────────┤
-│  BACKEND & ORM    ▸  Node.js  •  Hibernate ORM  •  RESTful API Design           │
-├─────────────────────────────────────────────────────────────────────────┤
-│  DATA & CLOUD     ▸  PostgreSQL (Supabase Engine)  •  MySQL Clusters           │
-├─────────────────────────────────────────────────────────────────────────┤
-│  AI & DEVOPS      ▸  Ollama (Local LLMs)  •  n8n Orchestration  •  VPS Tuning   │
-└─────────────────────────────────────────────────────────────────────────┘
+### Technical Stack
+
+* **Languages:** Python, TypeScript, JavaScript (ES6+), Java, SQL, PHP
+* **AI & Computer Vision:** OpenCV, MediaPipe, PyTorch (Learning), Pandas, NumPy, Ollama (Local LLMs)
+* **Frontend & Backend:** React, Next.js, Node.js, Java Servlets/JSP, RESTful APIs, Tailwind CSS
+* **Databases & Infrastructure:** MySQL, PostgreSQL (Supabase), Linux VPS, Git, n8n
 
 ---
 
-###  Engineering Analytics
-
-<div align="center">
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=savindugeethma&show_icons=true&theme=dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=savindugeethma&layout=compact&theme=dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=94a3b8" width="49%" />
-</div>
+### Current Focus (2026–2027)
+* Strengthening core algorithms, system design, and production backend engineering.
+* Deepening practical skills in **Computer Vision, Linux, and ROS 2** toward Physical AI & Robotics research.
 
 ---
 
-###  Profile Compilation (System Blueprint)
-
-```python
-from dataclasses import dataclass
-from typing import List
-
-@dataclass(frozen=True)
-class Philosophy:
-    core: str = "Compounding enterprise scale by offloading infrastructure maintenance to intelligent machines."
-    stack: List[str] = ("Strict Type Safety", "Universal Apps", "Distributed Autonomy")
-
-# Active Execution Loop
-while True:
-    build_concept()
-    optimize_efficiency()
-    scale_ventures()
-
+### Connect
+* **LinkedIn:** [linkedin.com/in/savindu-geethma-249317305](https://www.linkedin.com/in/savindu-geethma-249317305)
+* **Website:** [geethz.dev](https://www.geethz.dev)
